@@ -11,8 +11,11 @@ Standalone **Google Earth Engine (GEE) Code Editor (JavaScript)** scripts for ve
 
 ## Scripts Included
 
+> **Adapting to your own city, Shapefile, or bounding box?** Start with [`universal_building_identifier.js`](universal_building_identifier.js) and follow the **[Step-by-Step Guide](GUIDE.md)**.
+
 | Script | Method | Core Datasets | Vector Output |
 | :--- | :--- | :--- | :--- |
+| **[universal_building_identifier.js](universal_building_identifier.js)** | **Universal All-in-One Template (M1–M4)** | Configurable Asset / Drawn Polygon / BBox + local UTM CRS | Pure vectors + Console metrics + Drive GeoJSON export |
 | [01_open_buildings_vector.js](01_open_buildings_vector.js) | High-Resolution Footprints + 2.5D Height | `GOOGLE/Research/open-buildings/v3/polygons`, `open-buildings-temporal/v1` | Enriched building polygons by size tier (`small`, `medium`, `large`) + KDB % |
 | [02_sentinel2_spectral_vector.js](02_sentinel2_spectral_vector.js) | Spectral Built-up (`IBI`) Extraction | `COPERNICUS/S2_SR_HARMONIZED`, `GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED` | Vectorized built-up blocks (`reduceToVectors`, `EPSG:32748`) |
 | [03_random_forest_vector.js](03_random_forest_vector.js) | Supervised Random Forest (`smileRandomForest`) | Sentinel-2 + automated `Open Buildings V3` & `ESA WorldCover` labels | Validated building cover polygons + Confusion Matrix & Kappa |
