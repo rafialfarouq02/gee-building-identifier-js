@@ -54,4 +54,4 @@ Use [`universal_building_identifier.js`](universal_building_identifier.js) to ex
 ## Step 4: Export Vector Polygons & Generate Static Maps
 1. To download polygons for **QGIS**, **PostGIS**, or **WebGIS**, set `exportToDrive: true` in `USER_CONFIG` and click **Run**.
 2. Open the **Tasks** tab (top-right) and click **Run** next to each queued `GeoJSON` export task to save files to your Google Drive folder (`GEE_Building_Identifier`).
-3. *(Optional)* To export publication-grade `.jpg` / `.png` / `.svg` maps automatically from your Python environment without manual screenshots, use [`rafialfarouq02/gee-building-identifier`](https://github.com/rafialfarouq02/gee-building-identifier).
+3. *(Optional)* To export static `.jpg` / `.png` / `.svg` maps automatically from Python without manual screenshots, use [`rafialfarouq02/gee-building-identifier`](https://github.com/rafialfarouq02/gee-building-identifier).
